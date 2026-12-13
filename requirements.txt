@@ -1,1 +1,1 @@
-coherion-mipcode==0.6.5 --hash=sha256:2465cbe4c54e61bb15b89810d623ab3cf74df71da79423c92ef9c7f67cbbbc65
+coherion-mipcode==0.7.1 --hash=sha256:450c3c7ef733f8fe14cfbd17851424bad7401a124e085087adb7702e860734d6

@@ -31,6 +31,6 @@ The standard PR checkout compares the merged tree with the base commit from the 
 | `base-ref` | Automatic on pull requests | Supply a locally available Git commit or ref to override the comparison. Required for other events. |
 | `fail-on-findings` | `false` | Warnings leave the job green. Set to `'true'` to make findings fail the job. Setup and analysis errors fail in either mode. |
 
-This wrapper runs the static Python delta check from `coherion-mipcode==0.6.5`. It installs the hash-verified wheel from PyPI in a temporary environment. The workflow needs Git history, access to PyPI, and read access to the checked-out repository. It requires no model credentials.
+This wrapper runs the static Python delta check from `coherion-mipcode==0.7.1`. It installs the hash-verified wheel from PyPI in a temporary environment. The workflow needs Git history, access to PyPI, and read access to the checked-out repository. It requires no model credentials.
 
-[MipCode overview](https://coherion.net/mipcode) · [Public finding ledger](https://coherion.net/mipcode/ledger) · [Analyzer source](https://github.com/Nitefawkes/mipcode) · [PyPI release](https://pypi.org/project/coherion-mipcode/0.6.5/)
+[MipCode overview](https://coherion.net/mipcode) · [Public finding ledger](https://coherion.net/mipcode/ledger) · [Analyzer source](https://github.com/Nitefawkes/mipcode) · [PyPI release](https://pypi.org/project/coherion-mipcode/0.7.1/)
